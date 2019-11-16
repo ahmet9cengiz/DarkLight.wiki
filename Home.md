@@ -1,17 +1,17 @@
 Welcome to the DarkLight documentation page.
 
-1.	Game Overview:
+1.0.	Game Overview:
         DarkLight is a stealth strategy game that requires the player to collect coins while progressing through 
         levels as quickly as possible.  The user will have to decide how many coins are worth the risk though!  
         The longer that they are in a level, the brighter the light sources that they are hiding from will become. 
 
-2.	Game Flow Summary:
+2.0.	Game Flow Summary:
 2.1.    The game will start users at the basic intro stage each time the game is started.  The first level or two 
         will introduce the user to the mechanics of the game.  Once completed the user will progress to the levels 
         that are intended to become progressively more challenging. 
 2.1.1.  Multiplayer will progress for a number of rounds and end in a head to head challenge of **some kind**
 
-3.	Gameplay and  Mechanics
+3.0.	Gameplay and  Mechanics
 3.1.	Gameplay -- The user will control their character and collect coins while sticking to the shadows created 
         from the orbs of light that are present
 3.1.1.	Game Progression -- The user will progress to the next level after collecting the "key coin".  Picking 
@@ -53,7 +53,7 @@ Welcome to the DarkLight documentation page.
 
 
 
-4.	Story, Setting and Character  
+4.0.	Story, Setting and Character  
 4.1.	Story and Narrative – Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
 4.2.	Game World
 4.2.1.	General look and feel of world
@@ -61,29 +61,29 @@ Welcome to the DarkLight documentation page.
 4.3.	Characters.  Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters 
 
 
-5.	Levels
+5.0.	Levels
 5.1.	Levels.  Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
 5.2.	Training Level
 
 
-6.	Interface
+6.0.	Interface
 6.1.	Visual System.  If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
 6.2.	Control System – How does the game player control the game?   What are the specific commands?
 6.3.	Audio, music, sound effects
 6.4.	Help System
 
 
-7.	Artificial Intelligence:
+7.0.	Artificial Intelligence:
 7.1.	Opponent  and Enemy AI – The active opponent that plays against the game player and therefore requires strategic decision making 
 7.2.	Non-combat and Friendly Characters
 7.3.	Support AI -- Player and Collision Detection, Pathfinding
 
 
-8.	Technical 
+8.0.	Technical 
 8.1.	Target Hardware
 8.2.	Development hardware and software, including Game Engine
 8.3.	Network requirements
-9.	Game Art – Key assets, how they are being developed.  Intended style.
+9.0.	Game Art – Key assets, how they are being developed.  Intended style.
 
 
 
