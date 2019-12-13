@@ -3,18 +3,20 @@ Welcome to the DarkLight documentation page.
 Game Overview:
         DarkLight is a stealth strategy game that requires the player to collect coins while progressing through 
         levels before the sun rises. As the player moves through the level there will be orbs of light that the 
-        user has to avoid.
+        user has to avoid, once the user reaches the top of the tower there will be a "key coin" that moves the 
+        user to the next level
 
 Game Flow Summary:
-       1.  The game will start users at the basic intro stage each time t
-he game is started.  The first level or 
-           two will introduce the user to the mechanics of the game.  Once completed the user will progress to the 
-           levels that are intended to become progressively more challenging.
+       1.  The game will start will start by giving the user background information on the game. After the user
+           progresses past this screen they will be loaded into the first level.
+       2.  The user will progress through the level collecting coins and avoid orbs of light.  The level ends when 
+           the user reaches the "key coin" that is at the end of the level.
  
 
-3.0.	Gameplay and  Mechanics
-3.1.	Gameplay -- The user will control their character and collect coins while sticking to the shadows created 
-        from the orbs of light that are present
+Gameplay and  Mechanics
+	Gameplay -- The user will control their character and collect coins while sticking to the shadows to avoid 
+        orbs of light that represent spot lights.  The user must also progress quickly through the level so that 
+        they are done before the sun rises.
 3.1.1.	Game Progression -- The user will progress to the next level after collecting the "key coin".  Picking 
         this coin up progresses the game to the next level.
 3.1.2.	Mission/challenge Structure -- Collect as many coins as you can to increase your score.
