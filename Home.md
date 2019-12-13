@@ -1,58 +1,24 @@
 Welcome to the DarkLight documentation page.
 
 Game Overview:
-        DarkLight is a stealth strategy game that requires the player to collect coins while progressing through 
-        levels before the sun rises. As the player moves through the level there will be orbs of light that the 
-        user has to avoid, once the user reaches the top of the tower there will be a "key coin" that moves the 
-        user to the next level
+        <ul><li>DarkLight is a stealth strategy game that requires the player to collect coins while progressing through levels before the sun rises. As the player moves through the level there will be orbs of light that the user has to avoid, once the user reaches the top of the tower there will be a "key coin" that moves the user to the next level</li></ul>
 
 Game Flow Summary:
-       1.  The game will start will start by giving the user background information on the game. After the user
-           progresses past this screen they will be loaded into the first level.
-       2.  The user will progress through the level collecting coins and avoid orbs of light.  The level ends when 
-           the user reaches the "key coin" that is at the end of the level.
+        <ul><li>  The game will start will start by giving the user background information on the game. After the user progresses past this screen they will be loaded into the first level.</li>
+       <li>The user will progress through the level collecting coins and avoid orbs of light.  The level ends when 
+           the user reaches the "key coin" that is at the end of the level.</li></ul>
  
 
 Gameplay and  Mechanics
-	Gameplay -- The user will control their character and collect coins while sticking to the shadows to avoid 
+	<ul><li>The user will control their character and collect coins while sticking to the shadows to avoid 
         orbs of light that represent spot lights.  The user must also progress quickly through the level so that 
-        they are done before the sun rises.
-3.1.1.	Game Progression -- The user will progress to the next level after collecting the "key coin".  Picking 
-        this coin up progresses the game to the next level.
-3.1.2.	Mission/challenge Structure -- Collect as many coins as you can to increase your score.
-3.1.2.1 *A timer could be implemented to make light sources cast longer rays the longer the user is on the level. 
-        This could create a risk/reward structure that encourages the user to collect as many coins as quickly as 
-        possible.
-3.1.2.2 *An alternative to 3.1.2.1 could be that the brightness of the light is increased as the number of coins 
-        decreases
-3.1.3.	Puzzle Structure -- Random dungeon creation past the intro levels.
-3.1.3.1.*Boss levels could be implemented by having every N levels not be random 
+        they are done before the sun rises.</li>
+<li>The mechanics of the game are based off a light mask that controls the darkness and rotating it simulates the sun rising.  Acceleration and momentum are handled with a vector.  Gravity is controlled by a gravity vector to simulate the downward force.</ul>
 
-3.1.4.	Objectives:
-3.1.4.1 The objective for single player is to progress to the highest level possible
-3.1.4.1.1 Once the main mechanics are ironed out we could create a narrative to allow the game to tell a story.
- 
-3.1.4. The objective for multiplayer player is to complete a certain number of levels.  Then based on number of 
-       coins collected and time taken the users health value is altered.  The two users will then try and compete 
-       in some way: fight/race to collect the most coins on a specific level
 
-3.2.	Mechanics:
-3.2.1.	Physics –- The game worlds camera will be top down so most physics will need to be altered to reflect this
-3.2.2.	Movement in the game -- Movement in the game will be linear in 8 directions
-3.2.3.	Objects –- Objects in the game (coins) will be collected on collision
-3.2.5.	Combat -- At a minimum will have ray tracing collision based on the orb of light obstacles.  Colliding 
-        with this will cause either a loss of health or reduce the users speed
-3.2.5.1 *Functionality for the user to be able to shoot a laser could be added
-3.2.5.2 *Users could also be give a way to hide/become invisible briefly 
 
-3.2.7.	Screen Flow -- The game should open to a title screen.  After passing the title screen it should open to a 
-        menu that has two options: play and options/help.  The play option will start the game
-3.2.7.1 *The menu will expand as more functionality is added.  A multiplayer option will lead to a new screen 
-        that allows the user to pick between split screen or connecting to a server. A high score menu could 
-        contain the list of users that scored the highest(could also/or display after eog) 
-
-3.3.	Game Options – What are the options and how do they affect game play and mechanics?
-3.4.	Replaying and Saving -- Allow the user to replay.  No save mechanism 
+Screen Flow 
+<ul><li> The game should open to a title screen that has three options: play, quit, and credits.  </li>
 
 
 
